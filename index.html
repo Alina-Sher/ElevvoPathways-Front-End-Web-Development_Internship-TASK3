@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TaskFlow — Organize your day</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== Header / Hero ===== -->
+  <header class="hero">
+    <nav class="nav container">
+      <div class="brand">
+        <svg class="logo" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="white" opacity="0.12"/><path d="M7 12.5l2.5 2.5L17 7" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="brand-name">TaskFlow</span>
+      </div>
+      <div class="nav-actions">
+        <a class="btn btn-outline" href="#pricing">Pricing</a>
+        <a class="btn btn-solid" href="#get-started">Get Started</a>
+      </div>
+    </nav>
+
+    <div class="hero-content container">
+      <div class="hero-text">
+        <h1>Organize your tasks. Focus on what matters.</h1>
+        <p class="lead">TaskFlow helps you capture, prioritize and collaborate — all in one beautiful app.</p>
+        <div class="hero-ctas">
+          <a id="get-started" class="btn btn-cta" href="#features">Try TaskFlow — Free</a>
+          <a class="btn btn-ghost" href="#features">Learn more</a>
+        </div>
+      </div>
+
+      <div class="hero-mock">
+        <!-- mock taskboard -->
+        <div class="mockboard" aria-hidden="true">
+          <div class="col">
+            <div class="card mini">Ideas<div class="chip">3</div></div>
+            <div class="card small">Plan homepage</div>
+            <div class="card small">Write blog draft</div>
+          </div>
+          <div class="col">
+            <div class="card mini">In Progress<div class="chip">2</div></div>
+            <div class="card small accent">Design hero section</div>
+          </div>
+          <div class="col">
+            <div class="card mini">Done<div class="chip">6</div></div>
+            <div class="card small">Deploy site</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Features ===== -->
+  <section id="features" class="section container reveal-section">
+    <h2 class="section-title">Key features</h2>
+    <p class="section-sub">Small features, big impact — everything you need to keep momentum.</p>
+
+    <div class="grid features-grid">
+      <article class="feature-card reveal">
+        <svg class="feature-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 7H3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.6" fill="none"/><path d="M8 11l2 2 5-5" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3>Smart scheduling</h3>
+        <p>Auto-prioritize tasks and get reminders so nothing slips through the cracks.</p>
+      </article>
+
+      <article class="feature-card reveal">
+        <svg class="feature-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M12 16v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M4.2 7.2L8.8 11.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        <h3>Simple task tracking</h3>
+        <p>Create, move and complete tasks with a single click — elegant and fast.</p>
+      </article>
+
+      <article class="feature-card reveal">
+        <svg class="feature-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8z" stroke="currentColor" stroke-width="1.4" fill="none"/><path d="M6 20v-1a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v1" stroke="currentColor" stroke-width="1.4" fill="none"/></svg>
+        <h3>Team collaboration</h3>
+        <p>Share lists, assign tasks and comment — keep everyone synced without the noise.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== Testimonials ===== -->
+  <section id="testimonials" class="section section-alt container reveal-section">
+    <h2 class="section-title">What people say</h2>
+
+    <div class="grid testimonials-grid">
+      <blockquote class="testimonial reveal">
+        <p>“TaskFlow replaced 5 apps in my workflow. Now I actually ship features on time.”</p>
+        <footer>— Ayesha, Product Designer</footer>
+      </blockquote>
+
+      <blockquote class="testimonial reveal">
+        <p>“Beautiful, fast, and reliable. My team loves the simplicity.”</p>
+        <footer>— Bilal, Frontend Engineer</footer>
+      </blockquote>
+
+      <blockquote class="testimonial reveal">
+        <p>“The reminders saved me from missing a deadline — game changer!”</p>
+        <footer>— Sara, Content Lead</footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- ===== Pricing ===== -->
+  <section id="pricing" class="section container reveal-section">
+    <h2 class="section-title">Pricing</h2>
+    <p class="section-sub">Simple plans for individuals and teams.</p>
+
+    <div class="grid pricing-grid">
+      <div class="plan-card reveal">
+        <h3>Free</h3>
+        <p class="price">Free</p>
+        <ul class="plan-features">
+          <li>Up to 3 projects</li>
+          <li>Basic reminders</li>
+          <li>Community support</li>
+        </ul>
+        <a class="btn btn-outline" href="#">Start free</a>
+      </div>
+
+      <div class="plan-card plan-popular reveal">
+        <div class="badge">Popular</div>
+        <h3>Pro</h3>
+        <p class="price">$9<span>/mo</span></p>
+        <ul class="plan-features">
+          <li>Unlimited projects</li>
+          <li>Priority reminders</li>
+          <li>Calendar sync & analytics</li>
+        </ul>
+        <a class="btn btn-solid" href="#">Get Pro</a>
+      </div>
+
+      <div class="plan-card reveal">
+        <h3>Team</h3>
+        <p class="price">$29<span>/mo</span></p>
+        <ul class="plan-features">
+          <li>Team boards & permissions</li>
+          <li>Shared dashboards</li>
+          <li>Dedicated support</li>
+        </ul>
+        <a class="btn btn-outline" href="#">Contact Sales</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <strong>TaskFlow</strong>
+        <p class="muted">Organize. Prioritize. Deliver.</p>
+
+        <!-- ✅ Moved social icons here -->
+        <div class="footer-socials">
+          <a href="https://www.linkedin.com/in/alina-sher-raniya/" target="_blank" aria-label="LinkedIn" class="social-icon">
+            <svg viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5C4.98 4.88 3.88 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM.5 8h4V24h-4zM8 8h3.7v2.2h.1c.5-1 1.9-2.2 4-2.2C20.3 8 21 11.4 21 15.3V24h-4v-8.2c0-2-.04-4.5-2.7-4.5-2.7 0-3.1 2.1-3.1 4.3V24H8z"/></svg>
+          </a>
+          <a href="https://github.com/Alina-Sher" target="_blank" aria-label="GitHub" class="social-icon">
+            <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5A12 12 0 0 0 0 12.7c0 5.3 3.4 9.8 8.2 11.4.6.1.8-.3.8-.6v-2c-3.3.7-4-1.4-4-1.4-.6-1.6-1.5-2-1.5-2-1.2-.8.1-.8.1-.8 1.3.1 2 1.4 2 1.4 1.1 2 2.9 1.4 3.7 1.1.1-.9.4-1.4.8-1.7-2.6-.3-5.4-1.3-5.4-5.9 0-1.3.5-2.3 1.3-3.2-.1-.3-.6-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.3 11.3 0 0 1 6 0c2.2-1.5 3.3-1.2 3.3-1.2.7 1.6.2 2.8.1 3.1.8.9 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.4 5.9.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A12 12 0 0 0 24 .5"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#testimonials">Testimonials</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom container">
+      <small class="muted">© <span id="year"></span> TaskFlow — Made By Alina Sher ❤️</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,167 @@
+:root{
+  --bg: #f6f8fb;
+  --accent: linear-gradient(90deg,#4f46e5 0%, #06b6d4 100%);
+  --card: #ffffff;
+  --muted: #64748b;
+  --radius: 12px;
+  --container: 1100px;
+  --glass: rgba(255,255,255,0.6);
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:var(--bg);
+  color:#0f172a;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.45;
+}
+
+/* container helper */
+.container{max-width:var(--container);margin:0 auto;padding:0 20px}
+
+/* ===== HERO ===== */
+.hero{
+  background: var(--accent);
+  color: #fff;
+  padding:28px 0 60px;
+  clip-path: polygon(0 0,100% 0,100% 90%,0 100%);
+}
+
+.nav{display:flex;align-items:center;justify-content:space-between;padding:10px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700}
+.logo{width:36px;height:36px}
+.brand-name{font-size:1.05rem;letter-spacing:0.2px}
+
+.nav-actions{display:flex;gap:10px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:999px;text-decoration:none;font-weight:600;cursor:pointer}
+.btn-outline{color:#fff;border:1px solid rgba(255,255,255,0.18);background:transparent}
+.btn-solid{background:#fff;color:#0f172a}
+.btn-ghost{background:transparent;color:rgba(255,255,255,0.95);border:none}
+.btn-cta{background:#fff;color:#0f172a;padding:12px 18px;border-radius:14px;box-shadow:0 8px 20px rgba(15,23,42,0.12)}
+
+.hero-content{display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center;padding:30px 0}
+.hero-text h1{font-size:clamp(1.8rem,3vw,2.8rem);margin:0 0 12px}
+.lead{opacity:0.95;color:rgba(255,255,255,0.95);margin-bottom:18px}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap}
+
+/* mock board */
+.hero-mock{display:flex;justify-content:center}
+.mockboard{display:flex;gap:12px;background:rgba(255,255,255,0.04);padding:12px;border-radius:10px}
+.mockboard .col{display:flex;flex-direction:column;gap:8px;width:130px}
+.card{background:rgba(255,255,255,0.06);padding:10px;border-radius:10px;color:#fff;font-size:0.9rem;box-shadow:0 6px 18px rgba(2,6,23,0.2)}
+.card.accent{background:rgba(255,255,255,0.12)}
+.card.mini{font-weight:700;display:flex;justify-content:space-between;align-items:center}
+.chip{background:rgba(255,255,255,0.14);padding:4px 8px;border-radius:999px;font-size:0.75rem}
+
+/* ===== SECTION LAYOUT ===== */
+.section{padding:72px 0}
+.section-alt{background:linear-gradient(180deg, rgba(6,182,212,0.04), transparent)}
+.section-title{font-size:1.5rem;margin:0 0 8px}
+.section-sub{color:var(--muted);margin:0 0 24px}
+
+/* ===== GRID UTILITIES ===== */
+.grid{display:grid;gap:20px}
+.features-grid{grid-template-columns:repeat(3,1fr)}
+.testimonials-grid{grid-template-columns:repeat(3,1fr)}
+.pricing-grid{grid-template-columns:repeat(3,1fr)}
+@media (max-width:980px){
+  .hero-content{grid-template-columns:1fr 320px}
+  .features-grid,.testimonials-grid,.pricing-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:720px){
+  .hero-content{grid-template-columns:1fr}
+  .features-grid,.testimonials-grid,.pricing-grid{grid-template-columns:1fr}
+  .mockboard{display:none}
+}
+
+/* ===== FEATURE CARD ===== */
+.feature-card{
+  background:var(--card);
+  padding:22px;border-radius:var(--radius);
+  box-shadow:0 8px 30px rgba(2,6,23,0.06);
+  display:flex;flex-direction:column;gap:12px;align-items:flex-start;
+}
+.feature-icon{width:36px;height:36px;color:#0f172a}
+.feature-card h3{margin:0;font-size:1.05rem;color:#0f172a}
+.feature-card p{margin:0;color:var(--muted)}
+
+/* ===== TESTIMONIALS ===== */
+.testimonial{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 8px 28px rgba(2,6,23,0.04)}
+.testimonial p{font-style:italic;margin-bottom:12px;color:#0b1220}
+.testimonial footer{color:var(--muted);font-weight:600;font-size:0.92rem}
+
+/* ===== PRICING ===== */
+.plan-card{background:var(--card);padding:20px;border-radius:14px;text-align:left;box-shadow:0 10px 30px rgba(2,6,23,0.05);position:relative}
+.plan-card h3{margin:0 0 8px;font-size:1.05rem}
+.price{font-size:1.6rem;font-weight:700;color:#0f172a;margin:0 0 12px}
+.price span{font-size:0.9rem;font-weight:600;color:var(--muted)}
+.plan-features{list-style:none;padding:0;margin:0 0 16px;color:var(--muted)}
+.plan-card .btn{width:100%;display:inline-block;text-align:center}
+.plan-popular{border:1px solid rgba(79,70,229,0.08)}
+.plan-popular .badge{position:absolute;right:14px;top:-12px;background:#ffecb3;color:#78350f;padding:6px 10px;border-radius:999px;font-weight:700;font-size:0.8rem}
+
+/* ===== FOOTER ===== */
+.site-footer{padding:28px 0;background:#0b1220;color:#fff;margin-top:40px}
+.footer-grid{display:flex;justify-content:space-between;gap:12px;align-items:center}
+.footer-links a{color:rgba(255,255,255,0.9);display:inline-block;margin-right:14px;text-decoration:none}
+.footer-bottom{margin-top:18px;text-align:center;color:rgba(255,255,255,0.7)}
+
+/* small tweaks */
+.muted{color:var(--muted);font-size:0.95rem}
+
+/* ===== REVEAL ANIMATIONS (initial state) ===== */
+.reveal, .reveal-section {opacity:0;transform:translateY(24px);transition:opacity 600ms ease,transform 600ms cubic-bezier(.2,.9,.3,1)}
+.reveal.in-view, .reveal-section.in-view{opacity:1;transform:none}
+
+/* spacing helpers */
+.container .grid + .grid{margin-top:16px}
+
+/* Footer */
+.site-footer {
+  background: #1e293b;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.footer-links a {
+  margin: 0 10px;
+  color: #cbd5e1;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: #6366f1;
+}
+
+.footer-socials {
+  margin-top: 10px;
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+}
+
+.footer-socials .social-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  color: white;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.footer-socials .social-icon:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px);
+}
+
+.footer-socials svg {
+  width: 18px;
+  height: 18px;
+}
